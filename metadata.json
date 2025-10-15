@@ -1,0 +1,6 @@
+{
+  "name": "Game Club 🎮",
+  "Author Name": "Deep Dey",
+  "description": "A single-page application featuring a collection of classic games designed to work completely offline after the first load. Includes Memory Game, Snake, Tic-Tac-Toe, and a Quiz, with more to come. All progress is saved locally.",
+  "requestFramePermissions": []
+}
